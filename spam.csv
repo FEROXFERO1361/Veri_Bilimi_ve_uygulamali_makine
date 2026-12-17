@@ -1,0 +1,61 @@
+label,text
+ham,"Hey Arda, are we still meeting at the library at 2 PM to review the project notes?"
+ham,Can you send me the slides from yesterday's lecture when you get a chance?
+ham,Don't forget to buy milk and bread on your way home tonight.
+spam,"URGENT! You have won a $1,000 gift card! Click here now to claim your prize before midnight."
+spam,Congratulations! Your account has been selected for a free cash bonus. Verify your details immediately.
+ham,The lab report deadline has been moved to next Wednesday at 5 PM.
+spam,Limited time offer: Get cheap loans with zero credit check today! Apply online now.
+ham,Let's grab coffee after class and go over the algorithm homework together.
+spam,WINNER!! Claim your free iPhone now by replying with your full name and address.
+ham,I just pushed the updated code to the repository. Let me know if it runs cleanly.
+spam,Exclusive investment alert! Double your money in 24 hours with guaranteed returns.
+ham,Are you free this weekend for a quick study session on statistics?
+spam,Your email storage is full. Click the link below to upgrade for free or lose messages.
+ham,"Thanks for helping me debug that loop earlier, it works properly now."
+spam,Free entry in 2 a wkly comp to win FA Cup final tkts! Text WIN to 85233 now.
+ham,See you tomorrow morning in room B204.
+spam,Act now! Special discount up to 90% off luxury watches. Limited stock available.
+ham,Did you check the exam schedule posted on the department page?
+spam,You have a pending package delivery. Pay a small customs fee via this link to release it.
+ham,I'll bring my laptop so we can test the dataset together.
+spam,Get rich fast from home with no experience required! Start earning today.
+ham,Happy birthday! Hope you have a great day ahead.
+spam,Security alert: Unusual sign-in detected. Confirm your password right away.
+ham,Let's meet by the main entrance in ten minutes.
+spam,Claim your 100% free voucher now! Offer expires in 2 hours.
+ham,Can you review my draft before we submit it?
+spam,"Private loan approved up to $25,000! No collateral needed, reply YES."
+ham,The bus is running ten minutes late today.
+spam,Win a luxury vacation package for two! Enter your phone number to qualify.
+ham,I uploaded the clean CSV file to the shared folder.
+spam,Final notice: Your subscription will expire today unless you renew through this link.
+ham,Let's finish this section first and take a short break.
+spam,Earn extra income in your spare time with our simple online system.
+ham,Do you have the textbook with you? I want to check chapter four.
+spam,Congrats! You earned a reward point balance. Redeem it before it expires.
+ham,I'll be online around eight if you want to discuss the model.
+spam,Hot deals on electronics today only! Buy one get one free.
+ham,"Good luck with the presentation today, you've got this."
+spam,Bank notice: Update your security token immediately to avoid account lock.
+ham,Let's keep the code clean and well-structured as planned.
+spam,Free crypto giveaway for the first 100 users! Claim your tokens now.
+ham,I finished cleaning the data and checked for missing values.
+spam,Lowest insurance rates guaranteed! Get your instant quote online.
+ham,Are we taking the train or walking to the station?
+spam,You've been chosen for a mystery shopping bonus! Sign up now.
+ham,Send me the error message if the script fails again.
+spam,Urgent reward notification: Your voucher is waiting to be collected.
+ham,Let's check the histogram and boxplot distributions next.
+spam,Lose 10 kg in one week with this miracle pill! Order today.
+ham,See you at the seminar later this afternoon.
+spam,Claim your free spin bonus now and win big cash prizes!
+ham,I'll double-check the labels before running the classifier.
+spam,Important account message: Click here to restore access immediately.
+ham,Thanks for the heads-up about tomorrow's quiz.
+spam,Zero down payment car deal available this weekend only!
+ham,We can split the tasks and finish ahead of schedule.
+spam,Free gift awaiting! Confirm your email address to claim.
+ham,"I'm heading out now, text me when you arrive."
+spam,Instant approval credit card with 0% APR for life! Apply now.
+ham,"Let's compare Naive Bayes, Decision Trees, and KNN results carefully."
